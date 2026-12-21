@@ -37,8 +37,8 @@
       ],
       "video": {
         "file": "scenes/rakshasa-room-newyear.mp4",
-        "sha256": "57e1c1774430834731e2b5745419d4e6536edc1cab9048df71caa985ee9735b0",
-        "bytes": 449846
+        "sha256": "acb0891918bd0cd643cc2dce532426abf6093ad6fcf18c0dc194cff528ad85ff",
+        "bytes": 1267148
       }
     },
     {
@@ -72,8 +72,8 @@
       ],
       "video": {
         "file": "scenes/rakshasa-room-winter.mp4",
-        "sha256": "1250bae939a7abc20c29e537f101af1b7e5cdc65f49752c22c82f823c3470806",
-        "bytes": 454305
+        "sha256": "69a652bc5cb6d54db057e0ff4758f7a6a05a69075fa7fe1563a0cbcc24711440",
+        "bytes": 1285055
       }
     },
     {
