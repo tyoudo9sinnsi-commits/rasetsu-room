@@ -1,12 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "scenes": [
     {
       "id": "christmas",
       "label": "クリスマス",
       "file": "scenes/rakshasa-room-christmas.webp",
-      "sha256": "4ed0fbac9bf2590fcb94a346c34ef85f6458276f02e6374dc2880c9dafcab309",
-      "bytes": 298584,
+      "sha256": "d7866a772747920758966ef3672802d913a45029ebd6012ff30ebfd32b5c4c0b",
+      "bytes": 231168,
       "priority": 100,
       "order": 0,
       "windows": [
@@ -14,14 +14,19 @@
           "from": "12-18",
           "to": "12-25"
         }
-      ]
+      ],
+      "video": {
+        "file": "scenes/rakshasa-room-christmas.mp4",
+        "sha256": "75be2ebe36d1b30a84824fea4e0202ef549853ea162a9ef1e7c1922e70c3e6fd",
+        "bytes": 373210
+      }
     },
     {
       "id": "newyear",
       "label": "お正月",
       "file": "scenes/rakshasa-room-newyear.webp",
-      "sha256": "57d931fdcc891e28ecb4108bbabd63b3b881a92829b87e2deda9caa2241e3287",
-      "bytes": 303220,
+      "sha256": "c1275a80c9b382c18ea7d04bdba93daae46fd7072592b7f0c47a674a67111ec9",
+      "bytes": 209568,
       "priority": 100,
       "order": 1,
       "windows": [
@@ -29,14 +34,19 @@
           "from": "12-29",
           "to": "01-03"
         }
-      ]
+      ],
+      "video": {
+        "file": "scenes/rakshasa-room-newyear.mp4",
+        "sha256": "57e1c1774430834731e2b5745419d4e6536edc1cab9048df71caa985ee9735b0",
+        "bytes": 449846
+      }
     },
     {
       "id": "setsubun",
       "label": "節分",
       "file": "scenes/rakshasa-room-setsubun.webp",
-      "sha256": "ecb7731f1c79cbeea27e57d30f0984e804dfdf83791af83d9a3af2948c0314ad",
-      "bytes": 293832,
+      "sha256": "0af39557f2968d7f5c6db28433fdc7a7d54fcf40c0ff0e8bf857a4fce0d36c61",
+      "bytes": 197642,
       "priority": 100,
       "order": 2,
       "windows": [
@@ -50,8 +60,8 @@
       "id": "winter",
       "label": "こたつでぬくぬく",
       "file": "scenes/rakshasa-room-winter.webp",
-      "sha256": "4d804ad376472855bd7f4aafb4e4583f008363484e8e3d5fde09231add3b3c0a",
-      "bytes": 293874,
+      "sha256": "a75bec152d2609802239cf6211858237432a1aa908aac2b0fb539629bfce731c",
+      "bytes": 205966,
       "priority": 50,
       "order": 3,
       "windows": [
@@ -59,24 +69,34 @@
           "from": "12-01",
           "to": "02-29"
         }
-      ]
+      ],
+      "video": {
+        "file": "scenes/rakshasa-room-winter.mp4",
+        "sha256": "1250bae939a7abc20c29e537f101af1b7e5cdc65f49752c22c82f823c3470806",
+        "bytes": 454305
+      }
     },
     {
       "id": "work",
       "label": "お仕事中",
       "file": "scenes/rakshasa-room-work.webp",
-      "sha256": "852939518fddbaa3ebbe5fe4dfed9c9c6011eb89a7b68fd3b482ee9a78a2aac8",
-      "bytes": 233416,
+      "sha256": "5d44d0730b7918ce950d97f0427ad8be85db6ebebc97212f8d52304db12b80a9",
+      "bytes": 142516,
       "priority": 10,
       "order": 4,
-      "windows": []
+      "windows": [],
+      "video": {
+        "file": "scenes/rakshasa-room-work.mp4",
+        "sha256": "40c3902f3f445356009a19ca1bbfdb5f37a0032b798ef53f7afc66ed80cae273",
+        "bytes": 314343
+      }
     },
     {
       "id": "night",
       "label": "くつろぎ中",
       "file": "scenes/rakshasa-room-night.webp",
-      "sha256": "f0113f595bef9f06cdbdfb4aa7186b9b53ff767afc3368b5eb66b3d1c6ce52c0",
-      "bytes": 244508,
+      "sha256": "9ff067091188d1305a658e17177f2ebef4ebeabaeda55ec29fb91b53503eba62",
+      "bytes": 178240,
       "priority": 10,
       "order": 5,
       "windows": []
@@ -85,11 +105,16 @@
       "id": "asmr",
       "label": "ASMR収録中",
       "file": "scenes/rakshasa-room-asmr.webp",
-      "sha256": "77e9c4fda10a183ff395b7668968eee39af4d946d6f56ebb1db85b5cd653b470",
-      "bytes": 227508,
+      "sha256": "41b8412beb7eee19a1a2d4204fc8fcecd2c7828c941547da9718c7c644dcbc90",
+      "bytes": 143564,
       "priority": 10,
       "order": 6,
-      "windows": []
+      "windows": [],
+      "video": {
+        "file": "scenes/rakshasa-room-asmr.mp4",
+        "sha256": "b5b4d70f0c889f4b8012f7243a37d4ae28c3d7d86e9e5e05b8e9409b65aace1d",
+        "bytes": 204861
+      }
     }
   ]
 }
