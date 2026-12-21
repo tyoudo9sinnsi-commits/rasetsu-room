@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "id": "christmas",
+      "label": "クリスマス",
+      "file": "scenes/rakshasa-room-christmas.webp",
+      "sha256": "4ed0fbac9bf2590fcb94a346c34ef85f6458276f02e6374dc2880c9dafcab309",
+      "bytes": 298584,
+      "priority": 100,
+      "order": 0,
+      "windows": [
+        {
+          "from": "12-18",
+          "to": "12-25"
+        }
+      ]
+    },
+    {
+      "id": "newyear",
+      "label": "お正月",
+      "file": "scenes/rakshasa-room-newyear.webp",
+      "sha256": "57d931fdcc891e28ecb4108bbabd63b3b881a92829b87e2deda9caa2241e3287",
+      "bytes": 303220,
+      "priority": 100,
+      "order": 1,
+      "windows": [
+        {
+          "from": "12-29",
+          "to": "01-03"
+        }
+      ]
+    },
+    {
+      "id": "setsubun",
+      "label": "節分",
+      "file": "scenes/rakshasa-room-setsubun.webp",
+      "sha256": "ecb7731f1c79cbeea27e57d30f0984e804dfdf83791af83d9a3af2948c0314ad",
+      "bytes": 293832,
+      "priority": 100,
+      "order": 2,
+      "windows": [
+        {
+          "from": "02-02",
+          "to": "02-03"
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "label": "こたつでぬくぬく",
+      "file": "scenes/rakshasa-room-winter.webp",
+      "sha256": "4d804ad376472855bd7f4aafb4e4583f008363484e8e3d5fde09231add3b3c0a",
+      "bytes": 293874,
+      "priority": 50,
+      "order": 3,
+      "windows": [
+        {
+          "from": "12-01",
+          "to": "02-29"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "label": "お仕事中",
+      "file": "scenes/rakshasa-room-work.webp",
+      "sha256": "852939518fddbaa3ebbe5fe4dfed9c9c6011eb89a7b68fd3b482ee9a78a2aac8",
+      "bytes": 233416,
+      "priority": 10,
+      "order": 4,
+      "windows": []
+    },
+    {
+      "id": "night",
+      "label": "くつろぎ中",
+      "file": "scenes/rakshasa-room-night.webp",
+      "sha256": "f0113f595bef9f06cdbdfb4aa7186b9b53ff767afc3368b5eb66b3d1c6ce52c0",
+      "bytes": 244508,
+      "priority": 10,
+      "order": 5,
+      "windows": []
+    },
+    {
+      "id": "asmr",
+      "label": "ASMR収録中",
+      "file": "scenes/rakshasa-room-asmr.webp",
+      "sha256": "77e9c4fda10a183ff395b7668968eee39af4d946d6f56ebb1db85b5cd653b470",
+      "bytes": 227508,
+      "priority": 10,
+      "order": 6,
+      "windows": []
+    }
+  ]
+}
