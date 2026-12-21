@@ -115,6 +115,21 @@
         "sha256": "b5b4d70f0c889f4b8012f7243a37d4ae28c3d7d86e9e5e05b8e9409b65aace1d",
         "bytes": 204861
       }
+    },
+    {
+      "id": "toji",
+      "label": "冬至",
+      "file": "scenes/rakshasa-room-toji.webp",
+      "sha256": "6e03011f181f10bb739b24d668e2fc219e60421f17ea9333cab5dcd029e6b1f4",
+      "bytes": 156604,
+      "priority": 110,
+      "order": 0,
+      "windows": [
+        {
+          "from": "12-21",
+          "to": "12-22"
+        }
+      ]
     }
   ]
 }
