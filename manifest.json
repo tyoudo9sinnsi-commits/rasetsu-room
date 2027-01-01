@@ -130,6 +130,66 @@
           "to": "12-22"
         }
       ]
+    },
+    {
+      "id": "valentine",
+      "label": "バレンタイン",
+      "file": "scenes/rakshasa-room-valentine.webp",
+      "sha256": "c0a5a950f3850fe6231d79de5e2847a41b986a47365862cab73f1de859e80594",
+      "bytes": 378746,
+      "priority": 100,
+      "order": 7,
+      "windows": [
+        {
+          "from": "02-11",
+          "to": "02-14"
+        }
+      ]
+    },
+    {
+      "id": "catday",
+      "label": "猫の日",
+      "file": "scenes/rakshasa-room-catday.webp",
+      "sha256": "c9439655e7fe2a58154f55b2d3992c99fd87c5f5cb9a44dd1facab5338771779",
+      "bytes": 401688,
+      "priority": 100,
+      "order": 8,
+      "windows": [
+        {
+          "from": "02-20",
+          "to": "02-22"
+        }
+      ]
+    },
+    {
+      "id": "hinamatsuri",
+      "label": "ひな祭り",
+      "file": "scenes/rakshasa-room-hinamatsuri.webp",
+      "sha256": "656b9f022e97d1a9c5a7843baaf9e10003088f12101a0ca8392d8e9ed66e42fe",
+      "bytes": 388188,
+      "priority": 100,
+      "order": 9,
+      "windows": [
+        {
+          "from": "02-27",
+          "to": "03-03"
+        }
+      ]
+    },
+    {
+      "id": "spring",
+      "label": "春",
+      "file": "scenes/rakshasa-room-spring.webp",
+      "sha256": "721fc365ec517d512f54e2699cdd73ac514b86854d3ac028a61d178e657ed492",
+      "bytes": 372454,
+      "priority": 50,
+      "order": 10,
+      "windows": [
+        {
+          "from": "03-01",
+          "to": "05-31"
+        }
+      ]
     }
   ]
 }
